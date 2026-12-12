@@ -117,4 +117,3 @@ Info:Credit({
     Link = "https://discord.gg/H4E277MV6c",
     Icon = "https://github.com/GamerScripterYT/Project-Clover/blob/main/Ui-Library/Discord.webp"
 })
-Library:Open()
